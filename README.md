@@ -19,7 +19,7 @@ Also: Hyper-V · Windows (CMD) · SSH / IPMI / KVM · server hardware · SQL bas
 
 ### 📌 Featured
 
-| | |
+| Link | Description |
 |---|---|
 | 🌐 **[Personal website](https://ozdemtas.github.io/)** | About me, experience and certifications (English & German) |
 | 🖥️ **[Proxmox lab for IT trainees](https://ozdemtas.github.io/proxmox-lab.html)** | My final project: isolated lab with 8 VMs, WireGuard VPN, firewall and role-based access |
