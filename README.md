@@ -8,7 +8,7 @@ I work hands-on in a datacenter and hosting environment with Linux and Windows: 
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat&logo=debian&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat)
 ![AlmaLinux](https://img.shields.io/badge/AlmaLinux-000000?style=flat&logo=almalinux&logoColor=white)
 ![Rocky Linux](https://img.shields.io/badge/Rocky%20Linux-10B981?style=flat&logo=rockylinux&logoColor=white)
 ![Windows 10 & 11](https://img.shields.io/badge/Windows%2010%20%26%2011-0078D4?style=flat)
